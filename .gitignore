@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+
+# generated on every run (commit one sample report in docs/sample_report/ instead)
+reports/*
+!reports/.gitkeep
