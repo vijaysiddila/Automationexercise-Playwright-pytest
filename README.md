@@ -51,7 +51,7 @@ automationexercise-playwright-pytest/
 
 ## Setup
 ```bash
-git clone https://github.com/<your-username>/automationexercise-playwright-pytest.git
+git clone https://github.com/vijaysiddila/automationexercise-playwright-pytest.git
 cd automationexercise-playwright-pytest
 
 python -m venv .venv
